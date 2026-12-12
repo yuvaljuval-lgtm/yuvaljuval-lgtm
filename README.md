@@ -22,7 +22,7 @@ Music Manager & Event Producer | Ex-NOC Engineer | AI & Automation Enthusiast
 
 ### Tools & Technologies
 ```
-Hermes Agent | Python | TypeScript | React | Debian Linux
+Claude | Python | TypeScript | React | Debian Linux
 ```
 
 ### Location
@@ -35,8 +35,6 @@ Customer Success Management, VIP Account Management, Operations, and Technical P
 
 ### Projects
 
-[![Hermes Agent](https://img.shields.io/badge/Hermes_Agent-Dashboard-blue)](https://github.com/yuvaljuval-lgtm/Hermes-agent)
-Custom dashboard improvements, animations, and accessibility enhancements for AI agent interface.
+**AI Agent Dashboard** — Custom dashboard improvements, animations, and accessibility enhancements for an AI agent interface (React, TypeScript).
 
-[![Hermes Backup](https://img.shields.io/badge/Hermes_Backup-Automation-green)](https://github.com/yuvaljuval-lgtm/Hermes-backup)
-Automated backup system for AI agent configurations, memory, and scheduled tasks.
+**Agent Backup Automation** — Automated backup system for AI agent configurations, memory, and scheduled tasks.
