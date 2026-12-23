@@ -26,7 +26,7 @@ Claude | Python | TypeScript | React | Debian Linux
 ```
 
 ### Location
-📍 Haifa, Israel
+📍 Tel Aviv, Israel
 
 ### Open To
 Customer Success Management, VIP Account Management, Operations, and Technical Project Management roles that blend my operational expertise with technology.
